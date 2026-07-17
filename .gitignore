@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# LaTeX auxiliary files
+proofs/*.aux
+proofs/*.log
+proofs/*.out
+proofs/*.toc
+proofs/*.bbl
+proofs/*.blg
+proofs/*.fdb_latexmk
+proofs/*.fls
+proofs/*.synctex.gz
+
+# Jupyter
+.ipynb_checkpoints/
+
+# NOTE: PDFs are intentionally NOT ignored — we track compiled proofs.
+# Do NOT add *.pdf to this file.
